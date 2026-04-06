@@ -2,6 +2,7 @@
     margin: 0px;
     padding: 0px;
     box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
 }
 #geral{
     width: 500px;
@@ -44,10 +45,11 @@ button{
     text-align: start;
     font-size: 20px;
 }
-#div-lista{
+#divlista{
     margin-top: 20px;
     background-color: rgba(128, 128, 128, 0.39);
     padding: 20px;
     border-radius: 10px;
     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    
 }
